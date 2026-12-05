@@ -3,6 +3,9 @@
 
 Fork this repository and make a local prototype that answers business FAQs and turns a simulated missed call into a callback. You control your fork and can use, adapt, and sell your own versions under the [MIT License](LICENSE), with its notice retained. Use your own branding; B.O.B. and Self-Defi names and marks are not licensed as trademarks.
 
+## Want a step-by-step AI coach?
+[Open the copy-and-paste workshop prompt](WORKSHOP-PROMPT.txt). Paste the entire prompt into any AI assistant you use. It will ask about your device, walk you through your own fork, and stop after you verify the local demo.
+
 ## 1. Take ownership
 1. Sign in to GitHub. At the top of this repository, select **Fork**.
 2. Choose your GitHub account as **Owner** and select **Create fork**. Verify that the repository address starts with your username.
